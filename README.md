@@ -10,8 +10,13 @@ Streamlit-приложение показывает распределение �
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
+можно просто
 
-Для публикации в Streamlit Community Cloud укажи `app.py` как точку входа и выбери Python 3.12. Для запуска также нужны `model.pickle`, `app_data.json` и `requirements.txt` в той же папке.
+```
+streamlit run app.py
+```
+<img width="1264" height="186" alt="image" src="https://github.com/user-attachments/assets/f676a47a-3c0f-4900-8ae4-2b47b470c2fd" />
+
 
 ## Данные и модель
 
